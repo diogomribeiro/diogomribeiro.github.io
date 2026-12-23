@@ -107,10 +107,6 @@ My interests are broad and mixed between the understanding of fundamental biolog
 
 🏢 Department of Computational Biology, Genopode, UNIL-Sorge, 1015 Lausanne, Switzerland
 
-✉️ <diogo.am.ribeiro@gmail.com>
-
-🐤 [Twitter](https://twitter.com/Diogo_M_Ribeiro)
-
 🔗 [LinkedIN](https://www.linkedin.com/in/diogo-ribeiro-783b4526/)	
 
 ***
